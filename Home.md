@@ -26,3 +26,7 @@ review - and then merge to develop
 each time you create a feature branch, make it from a fresh pull of develop
 
 each feature branch should be titled "issue-n-feature-name"
+
+Download and install vagrant and ansible 
+http://docs.ansible.com/ansible/intro_installation.html#latest-releases-via-pip
+
