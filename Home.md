@@ -13,7 +13,7 @@ master gets it updates from develop
 
 # How to setup your local environment
 * Fork the canonical repo from https://github.com/Drupal4Gov/Drupal-GovCon-2016
-* Git clone **your fork** locally
+* Git clone **your fork** locally<br>`cd ~/Sites ; git clone git@github.com:[your-github-username]/Drupal-GovCon-2016.git; cd Drupal-GovCon-2016`
 * [Configure the canonical repo as an upstream remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/)<br>`git remote add upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
 * Configure Acquia as another, **push-only**, remote [source](http://stackoverflow.com/a/7556269)<br>`git remote add acquia DONTFETCH-ONLYPUSH`<br>`git remote set-url --push acquia capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git`
  * If you don't have access to Acquia remote, contact someone in #website on slack
