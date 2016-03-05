@@ -15,7 +15,7 @@ master gets it updates from develop
 * Fork the canonical repo from https://github.com/Drupal4Gov/Drupal-GovCon-2016
 * Git clone **your fork** locally
 * [Configure the canonical repo as an upstream remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/)<br>`git remote add upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
-* Configure Acquia as another remote -- **only used for push**<br>`git remote add acquia capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git`
+* Configure Acquia as another remote -- **only to be used for push**<br>`git remote add acquia DONTFETCH-ONLYPUSH`<br>`git remote set-url --push acquia capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git`
  * If you don't have access to Acquia remote, contact someone in #website on slack
 
 # Git development steps
