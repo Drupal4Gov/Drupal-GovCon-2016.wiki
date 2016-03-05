@@ -22,7 +22,7 @@ master gets it updates from develop
 # Git development steps
 * Each time you are starting work, pull from the canonical drupal-gov-con develop branch to your local develop branch<br>`git fetch upstream; git checkout develop; git merge upstream/develop`
 * Create a feature branch to work in ([git flow is an excellent set of extensions/commands for managing branches](https://github.com/nvie/gitflow)), each feature branch should be titled "issue-n-feature-name" based on [an issue from the canonical Github project](https://github.com/Drupal4Gov/Drupal-GovCon-2016/issues)
- * [Optional] Initialize git flow<br>`git checkout -b master origin/master; git checkout develop ; git flow init -d`
+ * [Optional - _one time_] Initialize git flow<br>`git checkout -b master origin/master; git checkout develop ; git flow init -d`
   * Create feature branch with git flow<br>`git flow feature start [featureName]`
 * Do your work in Drupal and export anything to code
 * Stage and commit changes to your feature branch in small, incremental, meaningful commits with helpful commit messages
