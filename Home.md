@@ -13,7 +13,7 @@ master gets it updates from develop
 
 # How to setup your local environment
 * Fork the canonical repo from https://github.com/Drupal4Gov/Drupal-GovCon-2016
-* Git clone **your fork**
+* Git clone **your fork** locally
 * [Configure the canonical repo as an upstream remote](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
 * Configure Acquia as another remote -- **only used for push**
 
