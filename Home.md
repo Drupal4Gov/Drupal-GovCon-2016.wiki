@@ -27,7 +27,7 @@ master gets it updates from develop
 * Do your work in Drupal and export anything to code
 * Stage and commit changes to your feature branch in small, incremental, meaningful commits with helpful commit messages
 * When finished with your feature:
- * push your feature branch to your forked repo<br>`git push origin [featureName]`
+ * push your feature branch to your forked repo<br>`git push origin [featureName]`<br>`git flow feature publish [featureName]`if you are using git flow
  * [create a pull request](https://help.github.com/articles/creating-a-pull-request/) against drupal-gov-con develop branch ([more on pull requests](https://help.github.com/articles/using-pull-requests/))
  * [review and merge in github](https://help.github.com/articles/merging-a-pull-request/) OR [review and merge locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
 
