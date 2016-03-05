@@ -18,13 +18,14 @@ master gets it updates from develop
 * Configure Acquia as another remote -- **only used for push**
 
 # Git development steps
-* Each time you are starting work, pull from the canonical drupal-gov-con develop branch to your local develop branch(git fetch upstream; git checkout develop; git merge upstream/develop)
+* Each time you are starting work, pull from the canonical drupal-gov-con develop branch to your local develop branch<br>`git fetch upstream; git checkout develop; git merge upstream/develop`
 * Create a feature branch to work in ([git flow is an excellent set of extensions/commands for managing branches](https://github.com/nvie/gitflow)), each feature branch should be titled "issue-n-feature-name"
 * Do your work in Drupal and export anything to code
+* Stage and commit changes to your feature branch in small, incremental, meaningful commits with helpful commit messages
 * When finished with your feature:
- * push your feature branch to your forked repo
- * create a pull request against drupal-gov-con develop branch
- * review - and then merge to develop
+ * push your feature branch to your forked repo<br>`git push origin [FeatureName]`
+ * [create a pull request](https://help.github.com/articles/creating-a-pull-request/) against drupal-gov-con develop branch ([more on pull requests](https://help.github.com/articles/using-pull-requests/))
+ * [review and merge in github](https://help.github.com/articles/merging-a-pull-request/) OR [review and merge locally](https://help.github.com/articles/checking-out-pull-requests-locally/)
 
 **Remember**, each time you create a feature branch, make it from a fresh pull of develop
 
