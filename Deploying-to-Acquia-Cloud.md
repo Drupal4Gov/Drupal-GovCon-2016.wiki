@@ -30,6 +30,9 @@ for example:
 - Push changes and tag to github, and then to the acquia repo
 
 `git push upstream master`
+
 `git push upstream --tags`
+
 `git push acquia master`
+
 `git push acquia --tags`
