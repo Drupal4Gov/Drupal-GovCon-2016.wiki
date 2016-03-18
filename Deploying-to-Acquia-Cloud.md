@@ -1,8 +1,8 @@
 Assuming this naming of remotes:
 
-upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git
-origin (your fork) git@github.com:[username]/Drupal-GovCon-2016.git
-acquia capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git
+upstream `git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
+origin (your fork) `git@github.com:[username]/Drupal-GovCon-2016.git`
+acquia `capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git`
 
 - Test PR code locally, make sure to test database updates and feature reversion
 
