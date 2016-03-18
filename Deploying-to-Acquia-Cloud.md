@@ -19,11 +19,16 @@ acquia `capitalcamp@svn-6971.prod.hosting.acquia.com:capitalcamp.git`
 - Merge develop into master `git merge --no-ff develop`
 
 - Create a tag on the master branch that references the develop branch
+
 `git tag -a [ver] -m [log message]`
+
 for example:
+
 `git tag -a 2016-03-13 -m "Add speaker bio to splash page"`
 
+
 - Push changes and tag to github, and then to the acquia repo
+
 `git push upstream master`
 `git push upstream --tags`
 `git push acquia master`
