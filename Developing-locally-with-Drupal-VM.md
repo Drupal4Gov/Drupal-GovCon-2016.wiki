@@ -9,7 +9,7 @@
 1. Run vagrant up and watch the magic (the first time you run this it may take a while to download the Ubuntu 14.04 box)<br>`vagrant up`
 
 # Windows
-TODO
+TODO (in the meantime: http://docs.drupalvm.com/en/latest/other/windows/ )
 
 # Linux
 TODO
