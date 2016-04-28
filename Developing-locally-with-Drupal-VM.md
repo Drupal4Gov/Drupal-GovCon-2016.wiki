@@ -1,12 +1,74 @@
+# Drupal GovCon 2016 Quickstart
+
 # Mac
-## 1 - Download and install vagrant
+
+Download and install vagrant
 1. [Install Vagrant](https://github.com/geerlingguy/drupal-vm#1---install-vagrant)
 
-## 2 - Build the Virtual Machine
-1. [Follow steps to get the latest code of our repo](https://github.com/Drupal4Gov/Drupal-GovCon-2016/wiki#how-to-setup-your-local-environment)
-1. Inside box/ folder, make copies of both of the `example.*` files, and modify for any local changes required. We've already changed some items in the example config for our project.<br>`cd box/; cp example.drupal.make.yml drupal.make.yml; cp example.config.yml config.yml`
-1. (If you have Ansible installed on Mac/Linux) Run:<br>`sudo ansible-galaxy install -r provisioning/requirements.yml --force`
-1. Run vagrant up and watch the magic (the first time you run this it may take a while to download the Ubuntu 14.04 box)<br>`vagrant up`
+
+## Get the code
+
+- Fork our repo: https://github.com/Drupal4Gov/Drupal-GovCon-2016
+
+- Check out a local copy of your fork.
+
+    `git clone git@github.com:[you]/Drupal-GovCon-2016.git`
+    `cd Drupal-GovCon-2016`
+
+- Add a remote for upstream:
+
+    `remote add upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
+
+- Checkout the `develop` branch.
+
+    `git checkout develop`
+
+- Update from upstream repo
+
+    `git pull upstream develop`
+
+## Configure DrupalVM
+
+- Go to the box directory to configure DrupalVM (our local dev environment tool)
+
+    `cd box`
+
+- Copy example.config.yml to config.yml
+
+    `cp example.config.yml config.yml`
+
+- Install Ansible and ansible requirements for DrupalVM
+- Go to http://docs.ansible.com/ansible/intro_installation.html and follow directions for your system.
+- OSX http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx
+
+- Vagrant up
+- Go inside box via `vagrant ssh`
+
+## Install build tools
+
+`cd /var/www/drupalgovcon`
+`composer install`
+- Install node for front end build (IMPORTANT, build will fail if skipped)
+
+    `/var/www/drupalgovcon/docroot/sites/all/themes/custom/govcon_2016/install-node.sh 4.3.2`
+
+    `source ~/.bashrc && nvm use --delete-prefix 4.3.2`
+
+    `npm install -g grunt-cli`
+
+- Run `./task.sh setup:drupal:settings` This will generate
+  `docroot/sites/default/settings/local.settings.php` and
+  `docroot/sites/default/local.drushrc.php`. Update these with your local
+  database credentials and your local site URL. For DrupalVM the db credentials are drupal, drupal, drupal
+- Run `./task.sh setup`. This will build all project dependencies and install
+   drupal.
+
+After this initial setup, you should only need to run `./task.sh setup:build:all`
+when composer.json is updated, and `./task.sh setup:drupal:install` when you
+need to reinstall the site.
+
+For a full list of available project tasks, run `./task.sh -l`. See
+project-tasks.md for more information.
 
 # Windows
 TODO (in the meantime: http://docs.drupalvm.com/en/latest/other/windows/ )
