@@ -17,7 +17,7 @@ Download and install vagrant
 
 - Add a remote for upstream:
 
-    `remote add upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
+    `git remote add upstream git@github.com:Drupal4Gov/Drupal-GovCon-2016.git`
 
 - Checkout the `develop` branch.
 
