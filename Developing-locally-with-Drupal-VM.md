@@ -67,6 +67,42 @@ Download and install vagrant
   `docroot/sites/default/settings/local.settings.php` and
   `docroot/sites/default/local.drushrc.php`. Update these with your local
   database credentials and your local site URL. For DrupalVM the db credentials are drupal, drupal, drupal
+
+Example local.settings.php
+
+```
+<?php
+
+/**
+ * For a single database configuration, the following is sufficient:
+ **/
+$databases = array (
+  'default' =>
+    array (
+      'default' =>
+        array (
+          'database' => 'drupal',
+          'username' => 'drupal',
+          'password' => 'drupal',
+          'host' => 'localhost',
+          'port' => '3306',
+          'driver' => 'mysql',
+          'prefix' => '',
+        ),
+    ),
+);
+
+// Disable virus scanning on uploaded files.
+$conf['clamav_enabled'] = 0;
+$conf['clamav_enable_element_image_widget'] = 0;
+$conf['clamav_enable_element_file_widget'] = 0;
+$conf['cron_safe_threshold'] = 0;
+$conf['error_level'] = 1;
+$conf['stage_file_proxy_origin'] = '';
+
+$conf['theme_debug'] = TRUE;
+```
+
 - Run `./task.sh setup`. This will build all project dependencies and install
    drupal.
 
