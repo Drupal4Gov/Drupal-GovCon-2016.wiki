@@ -3,7 +3,17 @@
 # Mac
 
 Download and install vagrant
-1. [Install Vagrant](https://github.com/geerlingguy/drupal-vm#1---install-vagrant)
+
+- [Install Vagrant](https://github.com/geerlingguy/drupal-vm#1---install-vagrant)
+- Install Ansible
+- Go to http://docs.ansible.com/ansible/intro_installation.html and follow directions for your system.
+- OSX http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx
+
+or 
+
+`brew install ansible`
+
+Recommended Versions: Vagrant 1.8.1, VirtualBox 5.0.14, and Ansible 2.0.0
 
 
 ## Get the code
@@ -29,6 +39,8 @@ Download and install vagrant
 
 ## Configure DrupalVM
 
+See [DrupalVM Quickstart](https://github.com/geerlingguy/drupal-vm#quick-start-guide)
+
 - Go to the box directory to configure DrupalVM (our local dev environment tool)
 
     `cd box`
@@ -36,10 +48,6 @@ Download and install vagrant
 - Copy example.config.yml to config.yml
 
     `cp example.config.yml config.yml`
-
-- Install Ansible and ansible requirements for DrupalVM
-- Go to http://docs.ansible.com/ansible/intro_installation.html and follow directions for your system.
-- OSX http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx
 
 - Run ansible galaxy setup:
 
