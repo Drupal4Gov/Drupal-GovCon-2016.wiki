@@ -23,6 +23,7 @@ Recommended Versions: Vagrant 1.8.1, VirtualBox 5.0.14, and Ansible 2.0.0
 - Check out a local copy of your fork.
 
     `git clone git@github.com:[you]/Drupal-GovCon-2016.git`
+
     `cd Drupal-GovCon-2016`
 
 - Add a remote for upstream:
