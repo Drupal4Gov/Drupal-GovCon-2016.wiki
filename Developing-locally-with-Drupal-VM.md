@@ -43,7 +43,7 @@ Download and install vagrant
 
 - Run ansible galaxy setup:
 
-`sudo ansible-galaxy install -r provisioning/requirements.yml --force`
+  `sudo ansible-galaxy install -r provisioning/requirements.yml --force`
 
 - Run `vagrant up`
 
@@ -52,7 +52,9 @@ Download and install vagrant
 ## Install build tools
 
 `cd /var/www/drupalgovcon`
+
 `composer install`
+
 - Install node for front end build (IMPORTANT, build will fail if skipped)
 
     `/var/www/drupalgovcon/docroot/sites/all/themes/custom/govcon_2016/install-node.sh 4.3.2`
