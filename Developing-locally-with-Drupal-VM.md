@@ -41,7 +41,12 @@ Download and install vagrant
 - Go to http://docs.ansible.com/ansible/intro_installation.html and follow directions for your system.
 - OSX http://docs.ansible.com/ansible/intro_installation.html#latest-releases-on-mac-osx
 
-- Vagrant up
+- Run ansible galaxy setup:
+
+`sudo ansible-galaxy install -r provisioning/requirements.yml --force`
+
+- Run `vagrant up`
+
 - Go inside box via `vagrant ssh`
 
 ## Install build tools
